@@ -24,7 +24,8 @@ to the repository's author. The money goes where the work came from. Upstream.
 ## How it works
 
 1. **Anyone launches.** Paste the URL of a public GitHub repository that is not a fork. The coin opens on Montra in
-   one transaction. Its name and symbol come from the repository, and a repository has one coin.
+   one transaction. Its name and symbol come from the repository, and a repository has one coin. The launcher may
+   add an X profile and a website; the coin's page shows them as the launcher's links, not the author's.
 2. **Every trade pays 3%.** Montra keeps 0.4%. The rest is split by contract: 62% for the repository's author, 38%
    for the platform. The person who launched the coin receives no fees.
 3. **The author's share waits in a vault.** It is a contract on Elysium, and what it holds for each repository is
@@ -44,8 +45,7 @@ to the repository's author. The money goes where the work came from. Upstream.
 | Repository author (62% of the rest) | 1.61% | about 1.30% |
 | Platform (38% of the rest) | 0.99% | about 0.80% |
 
-For the first 5 minutes after a launch, buys pay a much higher fee: it starts at up to 99% and falls steadily to 3%.
-Sells are not affected.
+The fee is the same from the first trade on: a launch has no higher opening fee.
 
 ## What a coin here is, and is not
 
